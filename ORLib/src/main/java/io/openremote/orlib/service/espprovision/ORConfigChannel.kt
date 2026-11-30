@@ -145,7 +145,7 @@ class ORConfigChannel(private val device: ESPDevice) {
                 response.result.result != Response.ResponseResult.Result.SUCCESS
             ) {
               cont.resumeWithException(
-                ORConfigChannelError.InvalidResponse("Response result was not success")
+                ORConfigChannelError.InvalidResponse("Response result was not success"),
               )
             } else {
               // TODO: why the onCancellation ?

@@ -228,13 +228,13 @@ class ORFirebaseMessagingService : com.google.firebase.messaging.FirebaseMessagi
               alertButton.title,
               alertButton.action,
             ),
-          )
+          ),
         )
       }
     }
     LOG.info(
       "Showing notification id=$notificationId, title=$title, body=$body, action=$actionOR, buttons=" +
-        (buttonORS?.size ?: 0)
+        (buttonORS?.size ?: 0),
     )
     val notificationManager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager?
     notificationManager?.notify(notificationId.hashCode(), notificationBuilder.build())

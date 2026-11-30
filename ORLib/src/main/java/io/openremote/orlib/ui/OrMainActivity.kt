@@ -483,7 +483,7 @@ open class OrMainActivity : Activity() {
         url,
         contentDisposition,
         mimetype,
-      )
+      ),
     )
     request.allowScanningByMediaScanner()
     request.setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
@@ -600,7 +600,7 @@ open class OrMainActivity : Activity() {
           "provider" to "push",
           "hasPermission" to granted,
           "success" to true,
-        )
+        ),
       )
     } else {
       super.onRequestPermissionsResult(requestCode, permissions, grantResults)
@@ -808,7 +808,7 @@ open class OrMainActivity : Activity() {
                       "provider" to "push",
                       "hasPermission" to false,
                       "success" to true,
-                    )
+                    ),
                   )
                 },
               )
@@ -844,7 +844,7 @@ open class OrMainActivity : Activity() {
                         "provider" to "push",
                         "hasPermission" to false,
                         "success" to true,
-                      )
+                      ),
                     )
                   }
                   .show()
@@ -915,7 +915,7 @@ open class OrMainActivity : Activity() {
                 "provider" to "storage",
                 "key" to key,
                 "value" to null,
-              )
+              ),
             )
           }
         }
@@ -941,7 +941,7 @@ open class OrMainActivity : Activity() {
               override fun accept(responseData: Map<String, Any>) {
                 notifyClient(responseData)
               }
-            }
+            },
           )
         }
 
@@ -981,7 +981,7 @@ open class OrMainActivity : Activity() {
               override fun accept(responseData: Map<String, Any>) {
                 notifyClient(responseData)
               }
-            }
+            },
           )
         }
 
@@ -1019,7 +1019,7 @@ open class OrMainActivity : Activity() {
               override fun accept(responseData: Map<String, Any>) {
                 notifyClient(responseData)
               }
-            }
+            },
           )
         }
 

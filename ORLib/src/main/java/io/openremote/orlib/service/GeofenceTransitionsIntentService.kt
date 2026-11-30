@@ -179,7 +179,7 @@ class GeofenceTransitionsIntentService : BroadcastReceiver() {
         connection.outputStream.write("null".toByteArray(Charsets.UTF_8))
       } else {
         LOG.info(
-          "Sending location 'lat=${geofenceDefinition.lat}/lng=${geofenceDefinition.lng}' to server: HTTP ${geofenceDefinition.httpMethod} $url"
+          "Sending location 'lat=${geofenceDefinition.lat}/lng=${geofenceDefinition.lng}' to server: HTTP ${geofenceDefinition.httpMethod} $url",
         )
         connection.outputStream.write(locationJson.toByteArray(Charsets.UTF_8))
       }

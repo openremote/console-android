@@ -50,7 +50,7 @@ class EspressifProvisionManager(private val provisionManager: ESPProvisionManage
         android.Manifest.permission.ACCESS_FINE_LOCATION,
         android.Manifest.permission.BLUETOOTH_ADMIN,
         android.Manifest.permission.BLUETOOTH,
-      ]
+      ],
   )
   suspend fun searchESPDevices(devicePrefix: String): List<DeviceRegistry.DiscoveredDevice> {
     return withContext(Dispatchers.Main) {
@@ -103,7 +103,7 @@ class EspressifProvisionManager(private val provisionManager: ESPProvisionManage
         Manifest.permission.ACCESS_FINE_LOCATION,
         Manifest.permission.BLUETOOTH_ADMIN,
         Manifest.permission.BLUETOOTH,
-      ]
+      ],
   )
   fun stopESPDevicesSearch() {
     provisionManager.stopBleScan()
@@ -137,7 +137,7 @@ class DeviceRegistry(
         Manifest.permission.ACCESS_FINE_LOCATION,
         Manifest.permission.BLUETOOTH_ADMIN,
         Manifest.permission.BLUETOOTH,
-      ]
+      ],
   )
   fun disable() {
     if (bleScanning) stopDevicesScan()
@@ -150,7 +150,7 @@ class DeviceRegistry(
         Manifest.permission.ACCESS_FINE_LOCATION,
         Manifest.permission.BLUETOOTH_ADMIN,
         Manifest.permission.BLUETOOTH,
-      ]
+      ],
   )
   fun startDevicesScan(prefix: String? = "") {
     Log.d("espprovision", "startDevicesScan called with prefix >" + prefix + "<")
@@ -166,7 +166,7 @@ class DeviceRegistry(
         Manifest.permission.ACCESS_FINE_LOCATION,
         Manifest.permission.BLUETOOTH_ADMIN,
         Manifest.permission.BLUETOOTH,
-      ]
+      ],
   )
   fun stopDevicesScan(sendMessage: Boolean = true) {
     bleScanning = false
@@ -182,7 +182,7 @@ class DeviceRegistry(
         android.Manifest.permission.ACCESS_FINE_LOCATION,
         android.Manifest.permission.BLUETOOTH_ADMIN,
         android.Manifest.permission.BLUETOOTH,
-      ]
+      ],
   )
   private fun devicesScan(prefix: String) {
     provisionManager?.let { manager ->

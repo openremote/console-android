@@ -124,7 +124,7 @@ class DeviceProvision(
   }
 
   private fun mapDeviceProvisionAPIError(
-    error: DeviceProvisionAPIError
+    error: DeviceProvisionAPIError,
   ): Pair<ESPProviderErrorCode, String?> {
     return when (error) {
       is DeviceProvisionAPIError.BusinessError,
@@ -154,7 +154,7 @@ class DeviceProvision(
           override fun onPasswordGenerated(response: Response) {
             continuation.resume(response.password)
           }
-        }
+        },
       )
       .build()
       .generate()

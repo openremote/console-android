@@ -50,7 +50,7 @@ class OrPrivacyPolicyActivity : AppCompatActivity() {
         isAccepted = !isAccepted
 
         binding.buttonAccept.setEnabled(isAccepted)
-      }
+      },
     )
   }
 }

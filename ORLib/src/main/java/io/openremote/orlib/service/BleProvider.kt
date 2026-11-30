@@ -121,7 +121,7 @@ class BleProvider(val context: Context) {
         "success" to true,
         "enabled" to true,
         "disabled" to sharedPreferences.contains(bleDisabledKey),
-      )
+      ),
     )
   }
 
@@ -185,7 +185,7 @@ class BleProvider(val context: Context) {
         "action" to "DISCONNECT_FROM_DEVICE",
         "provider" to "ble",
         "success" to (currentGatt != null),
-      )
+      ),
     )
   }
 
@@ -202,7 +202,7 @@ class BleProvider(val context: Context) {
           "provider" to "ble",
           "success" to false,
           "error" to "Characteristic $characteristicID not found",
-        )
+        ),
       )
       return
     }
@@ -221,7 +221,7 @@ class BleProvider(val context: Context) {
               "provider" to "ble",
               "success" to false,
               "error" to "Characteristic $characteristicID not found",
-            )
+            ),
           )
           return
         }
@@ -281,7 +281,7 @@ class BleProvider(val context: Context) {
                       "action" to "CONNECT_TO_DEVICE",
                       "provider" to "ble",
                       "success" to false,
-                    )
+                    ),
                   )
                 }
               } else if ((status == 8 && newState == 0) || (status == 133 && newState == 0)) {
@@ -300,7 +300,7 @@ class BleProvider(val context: Context) {
                       "action" to "CONNECT_TO_DEVICE",
                       "provider" to "ble",
                       "success" to false,
-                    )
+                    ),
                   )
                   Log.w(
                     "BluetoothGattCallback",
@@ -314,7 +314,7 @@ class BleProvider(val context: Context) {
                     "action" to "CONNECT_TO_DEVICE",
                     "provider" to "ble",
                     "success" to false,
-                  )
+                  ),
                 )
                 Log.w(
                   "BluetoothGattCallback",
@@ -340,7 +340,7 @@ class BleProvider(val context: Context) {
                           isReadable = true,
                           isWritable = false,
                           value = null,
-                        )
+                        ),
                       )
                     }
 
@@ -430,7 +430,7 @@ class BleProvider(val context: Context) {
             private fun handleDeviceIndex(gatt: BluetoothGatt?) {
               if (readableDeviceIndex < deviceCharacteristics.size - 1) {
                 gatt?.readCharacteristic(
-                  deviceCharacteristics[++readableDeviceIndex].characteristic
+                  deviceCharacteristics[++readableDeviceIndex].characteristic,
                 )
               } else {
                 bleCallback.accept(
@@ -443,9 +443,9 @@ class BleProvider(val context: Context) {
                         "attributes" to
                           deviceCharacteristics.map {
                             createAttributeMap(it)
-                          }
+                          },
                       ),
-                  )
+                  ),
                 )
               }
             }
@@ -473,7 +473,7 @@ class BleProvider(val context: Context) {
                   "action" to "SEND_TO_DEVICE",
                   "provider" to "ble",
                   "success" to (status == BluetoothGatt.GATT_SUCCESS),
-                )
+                ),
               )
             }
 
@@ -558,9 +558,9 @@ class BleProvider(val context: Context) {
                           "name" to device.name,
                           "address" to device.address,
                         )
-                      }
+                      },
                   ),
-              )
+              ),
             )
           },
           scanPeriod,
@@ -582,9 +582,9 @@ class BleProvider(val context: Context) {
                       "name" to device.name,
                       "address" to device.address,
                     )
-                  }
+                  },
               ),
-          )
+          ),
         )
       }
     }

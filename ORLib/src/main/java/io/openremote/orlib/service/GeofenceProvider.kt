@@ -119,7 +119,7 @@ class GeofenceProvider(val context: Context) {
           .setExpirationDuration(Geofence.NEVER_EXPIRE)
           .setNotificationResponsiveness(5000)
           .setTransitionTypes(
-            Geofence.GEOFENCE_TRANSITION_ENTER or Geofence.GEOFENCE_TRANSITION_EXIT
+            Geofence.GEOFENCE_TRANSITION_ENTER or Geofence.GEOFENCE_TRANSITION_EXIT,
           )
           .build()
 
@@ -196,7 +196,7 @@ class GeofenceProvider(val context: Context) {
                   "latitude" to it.latitude,
                   "longitude" to it.longitude,
                 ),
-            )
+            ),
           )
           locationCallback = null
         }
@@ -307,7 +307,7 @@ class GeofenceProvider(val context: Context) {
           "action" to "GET_LOCATION",
           "provider" to "geofence",
           "data" to hashMapOf<String, Any>(),
-        )
+        ),
       )
       locationCallback = null
     }
@@ -373,7 +373,7 @@ class GeofenceProvider(val context: Context) {
           "provider" to "geofence",
           "hasPermission" to hasPermission,
           "success" to true,
-        )
+        ),
       )
 
       if (hasPermission) {
