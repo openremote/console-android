@@ -73,7 +73,7 @@ class QrScannerProvider(val context: Context) {
         "success" to true,
         "enabled" to true,
         "disabled" to sharedPreferences.contains(qrDisabledKey),
-      )
+      ),
     )
   }
 
@@ -96,7 +96,7 @@ class QrScannerProvider(val context: Context) {
         "action" to "SCAN_QR",
         "provider" to "qr",
         "success" to true,
-      )
+      ),
     )
   }
 }

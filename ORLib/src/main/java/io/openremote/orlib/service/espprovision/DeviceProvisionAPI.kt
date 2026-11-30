@@ -88,8 +88,8 @@ class DeviceProvisionAPIREST() : DeviceProvisionAPI {
         val responseText =
           BufferedReader(
               InputStreamReader(
-                if (responseCode in 200..299) connection.inputStream else connection.errorStream
-              )
+                if (responseCode in 200..299) connection.inputStream else connection.errorStream,
+              ),
             )
             .use { it.readText() }
 

@@ -127,7 +127,7 @@ class QrScannerActivity : AppCompatActivity() {
           override fun surfaceDestroyed(holder: SurfaceHolder) {
             cameraSource!!.stop()
           }
-        }
+        },
       )
     barcodeDetector!!.setProcessor(
       object : Detector.Processor<Barcode> {
@@ -142,7 +142,7 @@ class QrScannerActivity : AppCompatActivity() {
             finish()
           }
         }
-      }
+      },
     )
   }
 

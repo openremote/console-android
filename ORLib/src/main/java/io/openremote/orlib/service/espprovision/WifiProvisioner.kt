@@ -97,7 +97,7 @@ class WifiProvisioner(
                             "ssid" to network.wifiName,
                             "signalStrength" to network.rssi,
                           )
-                        }
+                        },
                     ),
                   )
                 }
@@ -110,7 +110,7 @@ class WifiProvisioner(
             stopWifiScan(false)
             sendWifiScanError(ESPProviderErrorCode.COMMUNICATION_ERROR, e.toString())
           }
-        }
+        },
       )
   }
 
@@ -159,7 +159,7 @@ class WifiProvisioner(
           }
 
           override fun provisioningFailedFromDevice(
-            failureReason: ESPConstants.ProvisionFailureReason?
+            failureReason: ESPConstants.ProvisionFailureReason?,
           ) {
             sendWifiConfigurationStatus(
               false,

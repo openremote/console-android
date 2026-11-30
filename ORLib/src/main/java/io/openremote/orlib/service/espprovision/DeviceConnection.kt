@@ -68,7 +68,7 @@ class DeviceConnection(
         Manifest.permission.ACCESS_FINE_LOCATION,
         Manifest.permission.BLUETOOTH_ADMIN,
         Manifest.permission.BLUETOOTH,
-      ]
+      ],
   )
   fun connectTo(deviceId: String, pop: String? = null, username: String? = null) {
 
